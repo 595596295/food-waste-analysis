@@ -1,3 +1,3 @@
 # greenhand
 
-# test
+# We are GreenHand from COMPCSI 778 
