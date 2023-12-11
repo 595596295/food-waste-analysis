@@ -1,7 +1,6 @@
 # greenhand
 
-
-# hello world
-# week 4
-# hello world
 # We are GreenHand from COMPCSI 778 
+
+# Week4-Monday
+# Start to understand and process dataset
