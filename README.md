@@ -1,4 +1,4 @@
-# greenhand
+# GreenHand
 
 ## Stage 1 - Feature Engineering - Week 4
 Description: Since we have two datasets, one is about nutritional information in different food, the other is about items customer purchase at a grocery store. We've employed some algorithms to investigate what kind of food groups are most popular. Next we want to research on nutritional profiles of these prevalent food groups. But the names of food in each dataset is different, further complicated by the presence of subcategories, such as whole milk versus UHT milk. To bridge this gap, we are going to do Feature Engineering to create, which will involve the creation, selection, and transformation of features specifically related to food names, aiming to establish a coherent linkage between the two datasets. This process is crucial for enhancing our understanding of the relationship between consumer preferences and nutritional values
@@ -21,19 +21,19 @@ Task 2: For Nutritional Analysis:
 ## Stage 3 - Building a Recommendation Systems - Week 7
 Description: do some resarch on different algorithms and find out which can be applied to our dataset
 
-Task 1: Choose Machine Learning Algorithms
-① Content-Based Recommendation: Use the nutritional features of foods to recommend items with similar nutritional profiles.
-② Hybrid Recommendation Systems: Combine collaborative and content-based recommendations to enhance accuracy and relevance of the recommendations.
+Task 1: Choose Machine Learning Algorithms  
+① Content-Based Recommendation: Use the nutritional features of foods to recommend items with similar nutritional profiles.  
+② Hybrid Recommendation Systems: Combine collaborative and content-based recommendations to enhance accuracy and relevance of the recommendations.  
 
-Task 2: Building the Recommendation System
-① Train the model: Train your model using the chosen algorithm on a training set.
-② Cross-validation: Evaluate your model's performance and adjust parameters to improve the quality of recommendations.
-③ Iterate the model: Continuously optimize the model based on user feedback and system performance.
+Task 2: Building the Recommendation System  
+① Train the model: Train your model using the chosen algorithm on a training set.  
+② Cross-validation: Evaluate your model's performance and adjust parameters to improve the quality of recommendations.  
+③ Iterate the model: Continuously optimize the model based on user feedback and system performance.  
  
-## Stage 4 - Exploration - after Week 7
-Description: to be confirmed
+## Stage 4 - Exploration - after Week 7  
+Description: to be confirmed  
 
-Task 1: User Interface Design: Provide a user-friendly interface to display the recommendations.
-Task 2: Power BI：connect to the data sources stored in AWS, making it possible to visualize analysis results, such as purchase patterns and nutritional analyses in charts and graphs.
-Task 3: AWS: to process data, train models, and deploy the recommendation system
+Task 1: User Interface Design: Provide a user-friendly interface to display the recommendations.  
+Task 2: Power BI：connect to the data sources stored in AWS, making it possible to visualize analysis results, such as purchase patterns and nutritional analyses in charts and graphs.  
+Task 3: AWS: to process data, train models, and deploy the recommendation system  
 
