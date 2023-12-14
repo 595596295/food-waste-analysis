@@ -7,10 +7,33 @@ Task 1: Feature Extraction and Matching: Extract key features, such as food cate
 Task 2: Data Transformation and Integration: Transform extracted features into a unified format, and merge the two datasets into a comprehensive dataset  
 Task 3: Validation: Validate and test the integrated dataset.
 
-## Stage 2 - algorithm? model? - Week 5
-Description: 
+## Stage 2 - Potential Machine Learning Algorithms - Week 5-6
+Description: do some resarch on different algorithms and find out which can be applied to our dataset
 
-Task 1: 
-Task 2: 
+Task 1: Clustering Customers Based on Buying Habits:   
+① K-Means Clustering: To segment customers into groups based on their purchase patterns.   
+② Hierarchical Clustering: To find a hierarchy of clusters for analyzing purchasing patterns at multiple scales.    
 
+Task 2: For Nutritional Analysis:  
+① Principal Component Analysis (PCA): To reduce the dimensionality of the nutrition dataset, highlighting the most important nutritional factors.  
+② Regression Models: To predict nutritional values of the frequent itemsets or to find correlations between certain nutritional components and buying patterns.  
+
+## Stage 3 - Building a Recommendation Systems - Week 7
+Description: do some resarch on different algorithms and find out which can be applied to our dataset
+
+Task 1: Choose Machine Learning Algorithms
+① Content-Based Recommendation: Use the nutritional features of foods to recommend items with similar nutritional profiles.
+② Hybrid Recommendation Systems: Combine collaborative and content-based recommendations to enhance accuracy and relevance of the recommendations.
+
+Task 2: Building the Recommendation System
+① Train the model: Train your model using the chosen algorithm on a training set.
+② Cross-validation: Evaluate your model's performance and adjust parameters to improve the quality of recommendations.
+③ Iterate the model: Continuously optimize the model based on user feedback and system performance.
+ 
+## Stage 4 - Exploration - after Week 7
+Description: to be confirmed
+
+Task 1: User Interface Design: Provide a user-friendly interface to display the recommendations.
+Task 2: Power BI：connect to the data sources stored in AWS, making it possible to visualize analysis results, such as purchase patterns and nutritional analyses in charts and graphs.
+Task 3: AWS: to process data, train models, and deploy the recommendation system
 
