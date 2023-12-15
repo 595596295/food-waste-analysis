@@ -2,6 +2,13 @@
 
 ## Topic: 
 
+## Target - Recommendation model and system
+We have identified the top ten foods that are most commonly wasted. Based on this ranking of wasted foods, we aim to analyze the first dataset (groceries category) to understand customer purchasing habits: identifying which foods are bought more frequently. This analysis will enable us to provide recommendations for combinations of six food groups.
+
+Additionally, considering the second dataset (cholesterol content), we will make recommendations for six food group combinations that align with dietary requirements and limitations.
+
+The technical goal of this project is to employ algorithms for predictive modeling. Our system will leverage these insights to make tailored food combination recommendations, ensuring both health compliance and a reduction in food waste.
+
 ## Stage 1 - Feature Engineering - Week 4
 Description: Since we have two datasets, one is about nutritional information in different food, the other is about items customer purchase at a grocery store. We've employed some algorithms to investigate what kind of food groups are most popular. Next we want to research on nutritional profiles of these prevalent food groups. But the names of food in each dataset is different, further complicated by the presence of subcategories, such as whole milk versus UHT milk. To bridge this gap, we are going to do Feature Engineering to create, which will involve the creation, selection, and transformation of features specifically related to food names, aiming to establish a coherent linkage between the two datasets. This process is crucial for enhancing our understanding of the relationship between consumer preferences and nutritional values
 
