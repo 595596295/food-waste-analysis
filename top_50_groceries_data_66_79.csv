@@ -1,0 +1,734 @@
+Member_number,Date,itemDescription
+1024,2015-10-08,"root vegetables, tropical fruit"
+1028,2014-04-24,"rolls/buns, onions, bottled water"
+1028,2014-05-04,"rolls/buns, sugar"
+1028,2014-10-11,"soda, butter"
+1028,2015-02-06,"onions, canned beer"
+1028,2015-11-07,"specialty chocolate, root vegetables"
+1036,2014-01-20,fruit/vegetable juice
+1050,2014-02-15,waffles
+1050,2014-05-30,yogurt
+1050,2014-06-03,yogurt
+1050,2014-10-10,whipped/sour cream
+1050,2014-12-10,"UHT-milk, dishes"
+1050,2015-04-05,"meat, whole milk"
+1064,2014-03-09,"root vegetables, whole milk"
+1064,2014-04-21,"cream cheese , rolls/buns"
+1064,2015-07-25,root vegetables
+1066,2014-01-02,"root vegetables, bottled beer"
+1066,2014-05-15,whole milk
+1075,2014-06-19,"UHT-milk, canned fish"
+1075,2015-01-29,"pip fruit, rolls/buns"
+1075,2015-07-20,"frankfurter, frozen meals, dishes"
+1075,2015-11-19,"frankfurter, citrus fruit, bottled water, fruit/vegetable juice"
+1090,2015-04-10,"beef, yogurt"
+1090,2015-08-31,"sausage, specialty chocolate, dishes, yogurt, pastry"
+1090,2015-10-21,whole milk
+1109,2014-06-19,"chocolate, whole milk"
+1109,2014-10-14,"curd, sugar"
+1109,2014-10-31,"pip fruit, margarine"
+1109,2014-11-22,"pip fruit, salty snack, pastry"
+1109,2015-06-04,"citrus fruit, frozen vegetables, margarine"
+1122,2014-09-25,"chicken, dishes"
+1122,2015-06-25,"root vegetables, frozen vegetables"
+1122,2015-12-21,"bottled water, citrus fruit"
+1138,2014-07-07,citrus fruit
+1138,2015-02-09,"whole milk, root vegetables"
+1138,2015-02-24,"rolls/buns, butter milk"
+1143,2014-07-14,"UHT-milk, soda"
+1143,2014-11-14,"pork, soda"
+1143,2014-11-18,pickled vegetables
+1143,2015-01-27,misc. beverages
+1143,2015-04-25,"soda, whole milk, whole milk, sugar"
+1146,2014-01-30,curd
+1146,2014-02-21,"frozen vegetables, pip fruit, root vegetables"
+1146,2014-03-28,candy
+1146,2014-05-23,"yogurt, soda, yogurt"
+1146,2014-12-07,"bottled water, waffles"
+1146,2015-11-06,"whole milk, bottled beer"
+1146,2015-12-09,"pork, margarine"
+1164,2015-03-30,"whole milk, root vegetables"
+1169,2014-01-11,soda
+1169,2014-01-15,rolls/buns
+1169,2014-01-25,"waffles, whole milk, white bread"
+1169,2014-02-05,"soda, margarine"
+1169,2014-04-01,bottled water
+1169,2014-05-29,whipped/sour cream
+1169,2014-12-15,bottled beer
+1186,2014-03-23,"white bread, domestic eggs"
+1186,2014-04-17,soda
+1186,2014-09-02,"soda, butter"
+1186,2015-04-26,whole milk
+1200,2014-02-27,brown bread
+1200,2015-08-08,"citrus fruit, root vegetables"
+1200,2015-09-26,"candy, dessert, rolls/buns, canned fish"
+1215,2014-04-28,yogurt
+1215,2014-07-30,"grapes, root vegetables"
+1215,2015-01-18,"pip fruit, semi-finished bread"
+1275,2014-01-18,"domestic eggs, butter milk"
+1275,2014-06-11,rolls/buns
+1275,2014-06-19,butter
+1275,2014-10-06,"citrus fruit, pastry"
+1275,2015-02-17,"sausage, onions"
+1275,2015-04-06,curd
+1275,2015-07-05,"root vegetables, butter, dessert"
+1275,2015-07-16,whole milk
+1275,2015-10-18,"white bread, specialty chocolate"
+1275,2015-11-04,citrus fruit
+1403,2014-11-01,fruit/vegetable juice
+1403,2015-03-25,"salty snack, semi-finished bread"
+1403,2015-05-15,"frankfurter, whipped/sour cream"
+1403,2015-05-16,"hamburger meat, curd"
+1415,2014-05-01,"sausage, fruit/vegetable juice"
+1415,2014-12-28,"sausage, domestic eggs"
+1423,2014-02-26,citrus fruit
+1444,2014-04-30,"pip fruit, yogurt"
+1444,2014-07-03,whole milk
+1444,2015-06-06,"butter, pickled vegetables, whole milk"
+1444,2015-10-14,"hamburger meat, whole milk, root vegetables, brown bread"
+1444,2015-12-16,rolls/buns
+1444,2015-12-29,"meat, margarine"
+1460,2014-07-05,"waffles, yogurt"
+1460,2015-01-13,ham
+1460,2015-06-24,"hamburger meat, tropical fruit, bottled water, whipped/sour cream"
+1467,2015-02-05,"sausage, tropical fruit"
+1467,2015-08-20,"ham, pickled vegetables"
+1484,2015-02-24,"root vegetables, whole milk"
+1484,2015-07-10,"beef, soda, white wine"
+1484,2015-08-27,"sausage, bottled beer"
+1513,2014-05-29,"whipped/sour cream, bottled beer"
+1513,2015-03-08,"yogurt, chocolate"
+1513,2015-12-11,"sausage, bottled beer"
+1519,2014-10-28,butter
+1531,2014-09-24,"meat, root vegetables"
+1531,2015-01-19,"sausage, pickled vegetables"
+1551,2015-01-14,"soda, rolls/buns"
+1551,2015-07-21,"dessert, curd"
+1551,2015-11-05,onions
+1551,2015-11-06,"tropical fruit, yogurt"
+1551,2015-11-08,frankfurter
+1586,2014-02-05,"pip fruit, rolls/buns"
+1586,2014-11-03,"citrus fruit, soda, butter"
+1594,2014-04-15,"sugar, bottled water"
+1594,2014-05-28,yogurt
+1594,2015-01-23,"brown bread, yogurt"
+1609,2014-05-03,"whole milk, fruit/vegetable juice"
+1609,2014-07-07,"pickled vegetables, butter"
+1609,2014-12-21,sugar
+1609,2015-03-05,white wine
+1609,2015-12-17,"rolls/buns, soda, chocolate, soda"
+1615,2014-07-06,white bread
+1615,2014-11-30,"white bread, bottled water"
+1615,2015-01-25,sausage
+1615,2015-03-12,"yogurt, pastry, whipped/sour cream, canned fish"
+1664,2014-01-10,"rolls/buns, misc. beverages, soda"
+1664,2014-06-10,"pork, sugar"
+1664,2015-01-04,"whole milk, frankfurter, whole milk, curd"
+1676,2014-03-29,"root vegetables, soda"
+1676,2014-05-15,misc. beverages
+1676,2014-11-11,tropical fruit
+1676,2015-11-10,"citrus fruit, whole milk, fruit/vegetable juice, dishes"
+1702,2014-02-26,waffles
+1702,2014-05-05,"pastry, whipped/sour cream"
+1702,2014-05-13,"pork, yogurt, margarine"
+1702,2014-12-01,"yogurt, pip fruit, yogurt"
+1702,2015-01-14,"whole milk, bottled beer"
+1708,2014-09-07,whole milk
+1708,2015-02-04,onions
+1708,2015-09-18,"whole milk, canned beer"
+1708,2015-12-28,"meat, citrus fruit, chocolate, pastry, rolls/buns"
+1800,2014-08-30,"whole milk, white wine"
+1800,2015-02-05,"whole milk, root vegetables, rolls/buns, whipped/sour cream"
+1800,2015-04-16,"chicken, bottled water, brown bread"
+1800,2015-07-31,rolls/buns
+1808,2014-11-29,"meat, whole milk"
+1808,2014-12-15,"sugar, citrus fruit"
+1808,2015-04-02,semi-finished bread
+1808,2015-07-21,"tropical fruit, rolls/buns, candy"
+1829,2014-02-26,"brown bread, rolls/buns"
+1829,2014-04-19,"pip fruit, yogurt"
+1829,2015-06-19,"pork, pork"
+1859,2014-01-14,soda
+1859,2014-04-02,"root vegetables, soda"
+1859,2014-05-11,"tropical fruit, butter milk"
+1859,2015-05-28,"root vegetables, meat"
+1859,2015-12-04,"canned beer, beef"
+1860,2014-01-31,"sausage, rolls/buns"
+1860,2014-07-26,"soda, semi-finished bread"
+1862,2014-05-21,seasonal products
+1862,2014-10-23,soda
+1862,2014-10-27,domestic eggs
+1862,2015-03-08,beef
+1862,2015-05-09,"pork, butter, seasonal products, coffee"
+1945,2014-02-12,fruit/vegetable juice
+1945,2014-05-11,"yogurt, whipped/sour cream"
+1945,2015-04-24,"canned beer, whipped/sour cream"
+1945,2015-04-30,"chocolate, whole milk, hamburger meat"
+1945,2015-05-02,"curd, bottled water, tropical fruit"
+1985,2014-05-18,"sausage, whole milk, dessert"
+1985,2014-06-06,"butter milk, bottled water"
+1985,2015-11-26,"bottled water, whole milk, rolls/buns"
+2054,2014-06-08,white bread
+2054,2014-11-21,yogurt
+2054,2015-12-15,"butter, citrus fruit, margarine, soda, whole milk"
+2081,2014-02-14,"hamburger meat, seasonal products"
+2081,2014-05-18,"hamburger meat, whole milk"
+2081,2015-01-22,"tropical fruit, citrus fruit, frankfurter, butter milk, UHT-milk"
+2142,2014-05-23,"bottled water, seasonal products"
+2142,2014-08-27,waffles
+2142,2014-10-25,"tropical fruit, frozen vegetables"
+2142,2015-05-19,"yogurt, pork, UHT-milk"
+2142,2015-06-25,"pip fruit, root vegetables, rolls/buns, curd, root vegetables, chocolate"
+2156,2014-02-15,"soda, chocolate"
+2156,2014-08-05,"rolls/buns, domestic eggs"
+2156,2015-05-15,whole milk
+2156,2015-07-08,"sausage, pip fruit, bottled water"
+2161,2014-04-05,soda
+2161,2014-09-24,"root vegetables, margarine"
+2162,2014-03-24,"whipped/sour cream, cream cheese "
+2162,2014-05-25,whole milk
+2162,2015-06-19,"tropical fruit, curd"
+2177,2014-02-10,domestic eggs
+2177,2014-06-29,"yogurt, salty snack"
+2177,2014-08-19,coffee
+2180,2014-09-27,"waffles, butter"
+2180,2014-12-18,butter
+2191,2014-10-22,dessert
+2191,2015-10-11,misc. beverages
+2191,2015-10-19,"beef, root vegetables"
+2191,2015-10-25,"pip fruit, whole milk, butter milk, yogurt"
+2192,2014-11-21,"margarine, rolls/buns, seasonal products"
+2192,2015-10-02,"frankfurter, soda"
+2195,2014-04-24,"misc. beverages, margarine"
+2195,2014-08-03,canned beer
+2195,2015-10-07,"tropical fruit, canned fish"
+2210,2014-12-30,"curd, beef"
+2210,2015-01-13,"frankfurter, whole milk, dishes"
+2210,2015-07-09,"sausage, rolls/buns"
+2210,2015-09-07,"pork, hamburger meat, whole milk, whole milk, fruit/vegetable juice"
+2210,2015-09-25,"pork, whole milk, domestic eggs"
+2215,2014-02-02,curd
+2215,2014-03-21,"bottled beer, whole milk"
+2215,2014-06-05,rolls/buns
+2215,2014-09-15,"whole milk, white bread"
+2215,2014-12-09,hamburger meat
+2215,2015-07-22,"salty snack, frozen vegetables"
+2215,2015-11-26,"citrus fruit, cream cheese "
+2219,2014-05-30,"root vegetables, root vegetables"
+2219,2014-09-13,"margarine, whipped/sour cream"
+2243,2014-01-10,"meat, tropical fruit, yogurt"
+2243,2014-02-10,meat
+2243,2015-01-31,soda
+2243,2015-09-15,"grapes, rolls/buns"
+2257,2014-06-27,hamburger meat
+2257,2015-03-13,"pork, pip fruit"
+2257,2015-05-02,whole milk
+2257,2015-05-15,"soda, yogurt"
+2258,2014-01-21,"seasonal products, butter"
+2258,2014-05-03,"yogurt, frozen meals"
+2258,2014-10-19,"soda, soda"
+2264,2014-07-22,"bottled beer, canned beer"
+2264,2014-10-17,"coffee, rolls/buns"
+2264,2015-12-01,tropical fruit
+2291,2014-03-26,"meat, domestic eggs"
+2291,2014-08-14,"pip fruit, canned beer"
+2291,2014-09-29,whole milk
+2291,2015-09-20,"ham, brown bread"
+2291,2015-10-04,"grapes, canned fish"
+2295,2014-06-13,rolls/buns
+2295,2015-02-25,"rolls/buns, pastry, fruit/vegetable juice"
+2295,2015-03-21,"rolls/buns, root vegetables"
+2295,2015-12-28,"frankfurter, pip fruit"
+2299,2014-04-04,"chicken, domestic eggs"
+2299,2014-04-08,"yogurt, yogurt"
+2313,2014-02-05,dishes
+2313,2015-02-18,pastry
+2326,2015-07-16,"citrus fruit, whole milk, UHT-milk"
+2326,2015-11-13,"pork, whipped/sour cream"
+2326,2015-11-29,"pork, misc. beverages"
+2328,2014-01-22,"bottled beer, grapes, candy"
+2328,2015-02-22,"beef, frankfurter, brown bread"
+2356,2014-04-21,"chicken, rolls/buns"
+2356,2015-01-31,"chicken, rolls/buns"
+2356,2015-02-02,"pip fruit, hamburger meat, butter, yogurt"
+2356,2015-06-15,"beef, canned beer, pastry, whole milk"
+2356,2015-08-31,"citrus fruit, butter milk"
+2384,2014-01-14,"semi-finished bread, rolls/buns, fruit/vegetable juice, tropical fruit"
+2384,2015-02-01,"chicken, tropical fruit"
+2416,2014-02-16,"butter milk, fruit/vegetable juice, pastry, margarine"
+2416,2015-02-15,"yogurt, yogurt"
+2419,2015-07-04,"sausage, pip fruit"
+2419,2015-08-22,"frozen meals, hamburger meat, whole milk, pastry, fruit/vegetable juice"
+2428,2014-01-04,"whole milk, soda"
+2428,2014-01-11,"domestic eggs, semi-finished bread"
+2428,2014-06-12,"whipped/sour cream, UHT-milk, fruit/vegetable juice"
+2428,2014-11-02,"yogurt, sugar, margarine"
+2428,2015-08-14,white wine
+2428,2015-08-21,"yogurt, butter, rolls/buns"
+2431,2014-01-17,"whole milk, soda, domestic eggs"
+2431,2014-02-28,"whole milk, whole milk"
+2431,2015-06-29,yogurt
+2431,2015-07-18,chicken
+2431,2015-10-27,rolls/buns
+2471,2015-03-19,"meat, onions, misc. beverages"
+2471,2015-08-13,"rolls/buns, frozen vegetables, hamburger meat, pork"
+2478,2014-02-09,"citrus fruit, soda"
+2478,2014-02-25,dessert
+2512,2014-09-28,"whole milk, bottled water"
+2512,2015-01-19,"butter, canned beer, domestic eggs, specialty chocolate, specialty chocolate, soda, root vegetables, canned fish"
+2512,2015-01-31,"cream cheese , rolls/buns"
+2512,2015-02-09,"whole milk, pastry, fruit/vegetable juice, coffee"
+2512,2015-04-23,"canned beer, ham, bottled water, domestic eggs"
+2528,2014-01-09,"sausage, soda, butter"
+2528,2014-03-15,"candy, coffee"
+2528,2015-10-19,"tropical fruit, margarine"
+2534,2014-03-29,"brown bread, canned beer"
+2534,2014-06-14,frankfurter
+2534,2014-09-02,beef
+2534,2015-05-18,"bottled water, soda, soda"
+2534,2015-08-11,pork
+2534,2015-09-08,"bottled water, soda"
+2581,2014-02-08,"canned beer, curd"
+2581,2014-05-26,"bottled water, dessert"
+2581,2015-08-22,"soda, canned beer, citrus fruit, frozen meals"
+2581,2015-12-14,"meat, coffee"
+2595,2014-03-01,rolls/buns
+2595,2014-06-01,"curd, cream cheese , domestic eggs"
+2595,2014-08-18,"tropical fruit, brown bread"
+2595,2015-01-23,"rolls/buns, sausage, whole milk, pastry, yogurt, dessert, curd, yogurt"
+2604,2014-03-04,"whole milk, butter milk"
+2604,2014-09-17,"grapes, whipped/sour cream, dishes"
+2604,2015-01-26,"citrus fruit, white bread"
+2604,2015-09-20,"tropical fruit, bottled water, dishes"
+2604,2015-12-02,"root vegetables, frankfurter"
+2606,2014-08-22,"citrus fruit, whole milk"
+2606,2014-11-01,whole milk
+2606,2015-01-26,"chicken, tropical fruit, rolls/buns"
+2630,2014-11-01,root vegetables
+2630,2015-01-21,"white wine, soda"
+2630,2015-02-15,"frankfurter, fruit/vegetable juice"
+2722,2014-07-26,root vegetables
+2722,2014-11-13,"citrus fruit, soda"
+2756,2014-05-14,canned fish
+2756,2014-08-10,"fruit/vegetable juice, rolls/buns"
+2756,2015-07-31,"sausage, rolls/buns, misc. beverages"
+2756,2015-11-23,"hamburger meat, curd"
+2778,2014-04-26,"yogurt, pip fruit"
+2778,2014-05-15,soda
+2778,2014-06-29,"grapes, soda"
+2778,2014-09-05,"domestic eggs, bottled beer"
+2785,2014-12-30,"chicken, chocolate"
+2785,2015-01-02,"frozen meals, beef"
+2785,2015-04-08,whole milk
+2785,2015-10-18,"tropical fruit, pork"
+2785,2015-12-07,"semi-finished bread, whole milk"
+2797,2014-08-08,"rolls/buns, soda"
+2797,2015-12-09,"chicken, coffee"
+2804,2014-03-21,"fruit/vegetable juice, white wine"
+2804,2014-05-07,"rolls/buns, brown bread"
+2804,2014-09-19,canned beer
+2804,2015-01-18,canned beer
+2812,2014-08-12,"whipped/sour cream, whipped/sour cream"
+2812,2014-08-28,"brown bread, whipped/sour cream"
+2816,2014-01-18,"citrus fruit, frozen vegetables, margarine"
+2816,2014-06-03,"citrus fruit, whole milk"
+2816,2015-01-10,"rolls/buns, tropical fruit, seasonal products, fruit/vegetable juice"
+2816,2015-05-15,"whole milk, pastry"
+2816,2015-06-19,"pastry, canned beer, yogurt"
+2816,2015-08-22,"onions, grapes, bottled beer"
+2816,2015-09-30,"chicken, root vegetables"
+2816,2015-11-10,"bottled beer, salty snack"
+2820,2014-11-24,"tropical fruit, soda"
+2869,2014-02-08,"bottled water, bottled beer, brown bread"
+2869,2014-08-11,"cream cheese , bottled water"
+2869,2015-04-29,"whole milk, curd, yogurt"
+2869,2015-10-12,"beef, tropical fruit, root vegetables, whole milk, cream cheese "
+2922,2014-02-23,soda
+2922,2014-06-06,"misc. beverages, coffee"
+2922,2015-12-26,"pip fruit, onions"
+2963,2014-01-03,"pickled vegetables, bottled water"
+2963,2014-05-27,"citrus fruit, frozen vegetables"
+2970,2014-11-11,canned fish
+2970,2015-12-30,"meat, rolls/buns"
+2987,2014-04-16,"misc. beverages, coffee"
+2999,2014-12-08,"margarine, whole milk, white bread"
+2999,2015-03-08,"sausage, butter milk"
+2999,2015-04-17,"beef, canned beer"
+3020,2014-06-13,"rolls/buns, bottled beer"
+3020,2015-08-27,"fruit/vegetable juice, white wine"
+3030,2014-02-05,"citrus fruit, pastry"
+3030,2014-06-12,whole milk
+3030,2014-11-19,rolls/buns
+3030,2014-12-14,"curd, whole milk"
+3048,2014-05-23,pastry
+3048,2015-06-06,"beef, butter"
+3048,2015-06-10,"frankfurter, rolls/buns, coffee, white wine"
+3048,2015-08-20,"sausage, bottled beer"
+3048,2015-10-11,"sausage, white bread"
+3048,2015-10-12,"chicken, rolls/buns, pip fruit"
+3052,2014-10-26,rolls/buns
+3052,2015-04-07,"citrus fruit, rolls/buns"
+3069,2014-04-04,"canned beer, dishes"
+3069,2015-09-04,"whole milk, tropical fruit, whole milk"
+3109,2014-03-25,"coffee, brown bread"
+3109,2014-10-14,"tropical fruit, canned beer"
+3109,2014-11-09,sausage
+3109,2015-06-29,soda
+3119,2014-01-10,"meat, whole milk, whole milk, yogurt"
+3119,2014-01-22,"salty snack, brown bread"
+3119,2014-02-07,tropical fruit
+3119,2015-02-20,chicken
+3119,2015-05-02,"sausage, chicken"
+3119,2015-06-28,"hamburger meat, grapes, candy"
+3124,2015-09-04,"citrus fruit, whole milk, rolls/buns"
+3132,2014-09-14,"pastry, bottled beer"
+3132,2015-07-30,"chicken, yogurt, waffles"
+3132,2015-08-29,"UHT-milk, cream cheese "
+3132,2015-12-08,soda
+3136,2014-04-28,soda
+3147,2015-02-20,citrus fruit
+3147,2015-12-24,tropical fruit
+3171,2014-10-17,"specialty chocolate, chocolate"
+3251,2014-05-11,"beef, rolls/buns"
+3251,2014-06-26,"whole milk, soda"
+3251,2014-10-20,soda
+3251,2015-05-07,"beef, butter, chocolate, frozen meals, margarine"
+3251,2015-09-11,"yogurt, rolls/buns, whole milk"
+3251,2015-10-09,soda
+3251,2015-12-26,"frankfurter, rolls/buns"
+3257,2014-02-09,"pastry, yogurt, bottled water, soda"
+3257,2015-02-13,"root vegetables, whole milk, meat, bottled water, domestic eggs"
+3268,2014-01-23,"citrus fruit, white bread"
+3268,2014-01-31,hamburger meat
+3268,2014-03-11,canned fish
+3268,2014-04-05,root vegetables
+3268,2015-04-18,"dessert, margarine"
+3268,2015-06-11,"canned beer, rolls/buns"
+3268,2015-07-13,"citrus fruit, whole milk"
+3269,2014-09-07,"sausage, yogurt"
+3269,2015-07-10,"whipped/sour cream, whole milk"
+3276,2014-08-08,sausage
+3276,2015-02-23,"chicken, whole milk"
+3276,2015-03-04,"whole milk, root vegetables, sausage, frozen vegetables, chocolate"
+3276,2015-06-30,"root vegetables, specialty chocolate, frozen vegetables, canned beer"
+3309,2014-01-30,"white bread, domestic eggs"
+3309,2014-03-19,"beef, brown bread"
+3309,2014-06-06,"whole milk, domestic eggs"
+3309,2015-01-21,salty snack
+3309,2015-02-09,"root vegetables, misc. beverages"
+3309,2015-05-17,"root vegetables, semi-finished bread"
+3309,2015-10-28,misc. beverages
+3315,2014-01-21,"frozen meals, whole milk"
+3315,2014-09-25,"rolls/buns, canned beer"
+3315,2014-12-27,"whole milk, yogurt"
+3315,2015-11-19,"tropical fruit, candy"
+3315,2015-12-09,"canned beer, whole milk, onions, coffee"
+3372,2014-02-25,"pork, canned beer"
+3378,2014-01-20,pork
+3378,2014-03-13,"canned fish, bottled water, rolls/buns"
+3378,2014-12-09,"rolls/buns, onions"
+3378,2015-01-13,"ham, canned beer"
+3382,2014-01-04,"yogurt, bottled beer, pastry"
+3382,2014-01-09,"candy, tropical fruit, rolls/buns"
+3382,2014-11-13,"dessert, UHT-milk"
+3421,2014-03-13,"frankfurter, dessert"
+3421,2014-06-13,pastry
+3421,2014-10-18,"sugar, waffles, soda"
+3421,2015-12-05,"citrus fruit, yogurt"
+3448,2014-09-26,beef
+3449,2015-08-03,"sausage, soda"
+3449,2015-10-10,"whole milk, white bread"
+3449,2015-11-29,"pork, soda, rolls/buns, brown bread"
+3478,2015-02-04,"canned beer, rolls/buns"
+3484,2014-04-07,frozen meals
+3484,2014-06-08,"pip fruit, pickled vegetables"
+3484,2014-11-19,"UHT-milk, rolls/buns"
+3484,2014-12-25,"beef, pickled vegetables"
+3484,2015-05-06,candy
+3484,2015-05-08,"canned beer, rolls/buns"
+3484,2015-05-15,"tropical fruit, white bread"
+3484,2015-09-22,"cream cheese , salty snack"
+3484,2015-10-10,sausage
+3484,2015-11-21,"whole milk, whole milk, semi-finished bread"
+3486,2014-01-27,"whole milk, whipped/sour cream"
+3486,2014-12-09,candy
+3486,2015-01-29,"hamburger meat, yogurt"
+3486,2015-08-11,"canned beer, citrus fruit"
+3486,2015-12-23,"pip fruit, root vegetables, pip fruit"
+3487,2014-03-25,"whole milk, onions"
+3487,2014-05-22,"whipped/sour cream, frozen vegetables"
+3487,2014-07-09,"rolls/buns, domestic eggs"
+3487,2014-09-01,"rolls/buns, seasonal products"
+3487,2014-09-02,"rolls/buns, bottled water"
+3487,2014-10-25,"pip fruit, sugar"
+3530,2014-01-24,rolls/buns
+3530,2014-03-21,specialty chocolate
+3530,2014-06-18,"frozen meals, soda"
+3566,2015-12-14,"sausage, pork"
+3608,2014-11-16,"waffles, specialty chocolate"
+3608,2015-11-27,"UHT-milk, rolls/buns"
+3608,2015-12-10,"sausage, whole milk, waffles"
+3610,2014-03-18,yogurt
+3610,2014-09-16,"whole milk, root vegetables"
+3624,2014-12-05,root vegetables
+3636,2014-10-08,"soda, brown bread, rolls/buns"
+3636,2014-11-19,"rolls/buns, bottled water"
+3636,2015-05-14,"whole milk, whole milk"
+3643,2014-06-03,"whipped/sour cream, bottled beer, fruit/vegetable juice, margarine"
+3643,2014-08-07,"root vegetables, soda"
+3643,2014-08-21,sugar
+3643,2014-09-26,pastry
+3643,2015-09-20,"bottled beer, frankfurter, pastry, frozen vegetables"
+3644,2014-02-20,"bottled beer, white wine"
+3644,2014-04-16,yogurt
+3644,2015-02-10,"yogurt, pastry"
+3664,2014-02-13,pastry
+3664,2015-04-05,"frozen vegetables, canned beer, brown bread, soda"
+3664,2015-05-30,whole milk
+3683,2014-05-10,curd
+3683,2014-07-11,bottled water
+3683,2015-04-12,"pork, frozen meals"
+3683,2015-05-12,canned beer
+3683,2015-10-06,"candy, root vegetables"
+3691,2014-02-24,bottled beer
+3691,2015-05-02,"canned beer, butter"
+3691,2015-08-08,"frankfurter, bottled water, yogurt, tropical fruit"
+3691,2015-08-24,"sausage, root vegetables, brown bread, soda"
+3691,2015-12-02,"yogurt, coffee, candy"
+3701,2015-01-22,"tropical fruit, white bread, specialty chocolate"
+3708,2014-07-17,"whole milk, cream cheese "
+3708,2014-10-27,"yogurt, pip fruit"
+3708,2015-03-09,pastry
+3727,2014-02-05,rolls/buns
+3727,2014-06-07,"citrus fruit, coffee"
+3727,2014-07-13,"whole milk, pastry"
+3727,2014-07-28,"citrus fruit, soda"
+3727,2015-05-19,"tropical fruit, curd"
+3753,2014-06-09,bottled beer
+3753,2014-12-28,"bottled beer, rolls/buns, UHT-milk"
+3779,2014-04-27,whole milk
+3779,2014-09-27,butter milk
+3779,2014-10-27,"ham, pastry"
+3779,2015-09-15,"frankfurter, frankfurter, tropical fruit"
+3779,2015-10-10,"yogurt, domestic eggs"
+3779,2015-10-11,"ham, white bread"
+3807,2014-02-03,fruit/vegetable juice
+3807,2015-10-26,"pip fruit, pork, seasonal products, canned beer"
+3829,2015-02-08,"citrus fruit, beef, coffee"
+3829,2015-06-25,"tropical fruit, tropical fruit"
+3829,2015-10-07,"pickled vegetables, soda, yogurt"
+3846,2014-08-25,"meat, dessert"
+3846,2014-11-07,"pickled vegetables, whole milk"
+3846,2015-01-28,"bottled water, domestic eggs"
+3854,2014-06-26,"whole milk, soda, soda"
+3854,2014-12-27,coffee
+3854,2015-03-19,citrus fruit
+3863,2014-05-04,bottled water
+3863,2014-07-19,"citrus fruit, whipped/sour cream"
+3863,2014-10-03,soda
+3863,2015-06-13,brown bread
+3876,2014-08-25,grapes
+3876,2014-10-12,domestic eggs
+3876,2015-03-10,butter milk
+3889,2014-11-22,"tropical fruit, soda"
+3889,2014-12-23,soda
+3892,2015-07-20,yogurt
+3898,2014-08-25,beef
+3898,2014-10-11,"hamburger meat, whipped/sour cream"
+3898,2015-08-21,"tropical fruit, bottled beer"
+3898,2015-11-04,"ham, pork, soda"
+3911,2014-01-08,margarine
+3911,2014-03-24,chocolate
+3911,2015-02-15,"frankfurter, dessert, soda, whipped/sour cream"
+3911,2015-05-03,"brown bread, margarine"
+3911,2015-07-30,"sausage, dessert"
+3911,2015-08-23,UHT-milk
+3922,2014-05-29,"soda, yogurt"
+3922,2015-01-04,"citrus fruit, beef, rolls/buns, whole milk"
+3922,2015-02-27,"dessert, chocolate"
+3922,2015-06-24,"whole milk, grapes"
+3922,2015-08-28,"citrus fruit, yogurt, citrus fruit, sausage, margarine, cream cheese "
+3942,2014-01-01,yogurt
+3942,2014-04-18,soda
+3942,2014-05-11,"whole milk, frozen vegetables, waffles"
+3942,2014-06-05,"canned fish, rolls/buns, domestic eggs"
+3942,2014-07-03,white wine
+3942,2014-12-16,hamburger meat
+3942,2015-04-04,whole milk
+3942,2015-10-11,rolls/buns
+3945,2014-01-25,"pip fruit, rolls/buns"
+3945,2014-10-15,margarine
+3945,2015-04-10,"seasonal products, onions"
+3947,2014-05-13,pip fruit
+3947,2015-04-16,rolls/buns
+3947,2015-06-13,meat
+3955,2015-08-28,"sausage, canned beer, whole milk"
+3955,2015-11-23,"whipped/sour cream, root vegetables"
+3958,2015-04-03,"citrus fruit, rolls/buns"
+3958,2015-04-11,"soda, rolls/buns"
+3958,2015-10-27,"curd, brown bread"
+3994,2014-02-12,onions
+3999,2015-04-19,"yogurt, sausage, whipped/sour cream, onions"
+3999,2015-05-19,"dessert, fruit/vegetable juice"
+3999,2015-06-02,whole milk
+3999,2015-11-15,"dessert, domestic eggs"
+3999,2015-11-16,"frozen meals, rolls/buns"
+4034,2014-08-29,citrus fruit
+4034,2015-08-29,"frankfurter, whole milk"
+4034,2015-11-13,"whole milk, rolls/buns"
+4051,2014-12-18,"bottled water, waffles, white bread"
+4051,2015-01-28,"whole milk, whole milk"
+4069,2014-04-08,brown bread
+4069,2014-10-08,pickled vegetables
+4069,2015-03-05,"rolls/buns, pork, pastry, soda"
+4076,2014-02-08,dessert
+4076,2014-07-04,"tropical fruit, whole milk"
+4076,2014-11-17,whole milk
+4076,2014-11-18,rolls/buns
+4076,2015-05-22,meat
+4088,2014-02-18,onions
+4088,2015-01-13,"chicken, pip fruit, curd"
+4088,2015-05-03,yogurt
+4088,2015-09-23,whole milk
+4092,2014-06-19,root vegetables
+4092,2015-03-29,"whole milk, beef"
+4092,2015-06-14,"onions, candy"
+4092,2015-09-30,"sausage, tropical fruit, butter"
+4162,2014-02-16,margarine
+4162,2014-04-15,"canned beer, brown bread"
+4162,2014-08-16,"bottled beer, whole milk, bottled water"
+4162,2015-12-22,"bottled beer, yogurt, pip fruit"
+4172,2014-02-16,whipped/sour cream
+4172,2015-02-18,"tropical fruit, grapes, whole milk, pastry, white bread"
+4172,2015-08-10,soda
+4173,2014-02-14,"candy, whipped/sour cream"
+4173,2015-11-05,"yogurt, hamburger meat"
+4197,2014-05-04,coffee
+4197,2014-09-29,pastry
+4197,2015-03-11,"soda, pastry, rolls/buns"
+4197,2015-05-13,butter
+4197,2015-06-02,chicken
+4197,2015-10-26,"beef, sausage, yogurt, soda"
+4219,2014-05-14,butter milk
+4219,2014-09-21,citrus fruit
+4219,2015-10-16,rolls/buns
+4228,2014-06-26,brown bread
+4228,2014-08-02,soda
+4228,2015-03-26,"whole milk, pip fruit, bottled water"
+4228,2015-04-04,white bread
+4228,2015-04-18,tropical fruit
+4324,2014-01-25,"chicken, misc. beverages"
+4324,2014-09-20,bottled water
+4324,2014-10-29,butter milk
+4324,2015-05-01,"sausage, sausage, pastry, tropical fruit, whole milk, white wine, whole milk"
+4363,2014-05-30,coffee
+4363,2014-12-24,frozen vegetables
+4363,2015-01-07,"whole milk, soda"
+4391,2014-01-23,"canned fish, salty snack"
+4391,2014-04-06,"butter, citrus fruit"
+4391,2014-10-19,UHT-milk
+4391,2014-10-24,pork
+4391,2015-03-26,"hamburger meat, soda, tropical fruit"
+4410,2014-05-24,"rolls/buns, candy, onions"
+4410,2014-11-24,"whole milk, curd, bottled beer"
+4410,2015-05-10,dessert
+4410,2015-12-10,salty snack
+4418,2014-12-09,whole milk
+4418,2015-01-13,ham
+4418,2015-04-10,"whipped/sour cream, rolls/buns"
+4427,2014-08-12,soda
+4427,2014-12-03,frankfurter
+4427,2015-01-14,"tropical fruit, sausage, root vegetables"
+4427,2015-01-31,white bread
+4441,2014-02-15,"butter, bottled beer"
+4441,2014-12-12,"fruit/vegetable juice, waffles"
+4441,2015-02-18,"soda, curd"
+4441,2015-05-05,"grapes, soda"
+4441,2015-06-17,dishes
+4441,2015-09-11,"citrus fruit, bottled beer, rolls/buns"
+4457,2014-06-21,pork
+4457,2015-03-09,"fruit/vegetable juice, rolls/buns, rolls/buns, margarine, pip fruit"
+4538,2014-06-18,"coffee, dishes"
+4538,2014-06-22,"soda, fruit/vegetable juice"
+4538,2015-11-28,sausage
+4555,2014-12-19,"chocolate, brown bread"
+4555,2015-03-31,"specialty chocolate, pip fruit"
+4555,2015-07-11,"citrus fruit, whole milk, yogurt, canned beer"
+4555,2015-07-23,"tropical fruit, pip fruit, whole milk"
+4555,2015-09-07,"citrus fruit, soda"
+4621,2014-03-28,chicken
+4636,2014-03-26,"citrus fruit, whole milk, pastry"
+4636,2014-07-28,soda
+4636,2015-05-01,"yogurt, specialty chocolate"
+4636,2015-10-04,"frankfurter, ham, tropical fruit, misc. beverages, tropical fruit, specialty chocolate"
+4640,2014-03-11,"rolls/buns, bottled water, bottled water"
+4640,2015-01-31,"domestic eggs, waffles, coffee"
+4640,2015-09-25,"root vegetables, pip fruit"
+4641,2014-03-16,"root vegetables, specialty chocolate"
+4641,2014-05-09,waffles
+4641,2014-11-05,"bottled water, whole milk"
+4641,2015-06-07,"meat, pip fruit"
+4641,2015-11-29,ham
+4667,2014-04-09,"rolls/buns, fruit/vegetable juice"
+4667,2014-05-03,"canned beer, white wine, chocolate"
+4667,2014-08-31,"soda, waffles"
+4667,2015-02-23,"sausage, rolls/buns"
+4667,2015-07-05,beef
+4667,2015-07-19,frankfurter
+4667,2015-08-25,"rolls/buns, cream cheese "
+4667,2015-12-01,root vegetables
+4690,2014-02-03,"chicken, butter"
+4690,2014-06-03,whole milk
+4690,2014-12-17,"rolls/buns, rolls/buns"
+4690,2014-12-20,salty snack
+4716,2014-05-18,grapes
+4716,2015-01-03,"sausage, bottled beer"
+4746,2014-02-01,margarine
+4746,2014-08-07,"sausage, sugar, semi-finished bread"
+4746,2014-12-02,bottled water
+4746,2015-06-06,"ham, whole milk"
+4746,2015-09-12,"frozen vegetables, yogurt"
+4746,2015-10-18,"meat, ham"
+4764,2014-05-29,brown bread
+4764,2014-08-28,"tropical fruit, domestic eggs, whipped/sour cream"
+4764,2015-09-27,"soda, pip fruit"
+4806,2014-07-05,margarine
+4806,2014-09-13,"citrus fruit, brown bread, candy, domestic eggs"
+4806,2015-10-27,"sausage, tropical fruit, yogurt"
+4806,2015-11-24,"tropical fruit, whole milk"
+4809,2014-05-28,"chicken, margarine"
+4809,2014-06-21,"brown bread, soda"
+4809,2014-07-13,"UHT-milk, sugar"
+4809,2015-04-02,whole milk
+4809,2015-04-13,curd
+4809,2015-09-28,"whole milk, pip fruit"
+4823,2014-02-22,"whole milk, candy"
+4823,2014-05-01,"UHT-milk, frozen meals"
+4823,2014-06-04,root vegetables
+4823,2014-09-16,rolls/buns
+4834,2015-04-27,"frankfurter, dessert"
+4852,2014-01-24,waffles
+4852,2014-09-01,"bottled water, curd"
+4852,2014-11-02,"brown bread, citrus fruit"
+4852,2015-04-28,"yogurt, soda, fruit/vegetable juice"
+4852,2015-06-17,"whole milk, pastry"
+4852,2015-06-29,"frankfurter, rolls/buns"
+4852,2015-08-21,pip fruit
+4862,2014-04-26,whole milk
+4862,2014-07-18,"yogurt, soda"
+4862,2014-08-06,"yogurt, tropical fruit, whipped/sour cream"
+4862,2014-12-10,"beef, white bread"
+4862,2015-05-15,root vegetables
+4863,2014-03-09,sugar
+4863,2015-12-30,"dessert, curd"
+4871,2014-07-07,"chocolate, canned beer"
+4871,2015-09-19,whole milk
+4871,2015-11-15,cream cheese 
+4925,2014-01-23,"whipped/sour cream, brown bread"
+4925,2014-04-10,rolls/buns
+4925,2014-09-26,"pip fruit, bottled water"
+4925,2014-12-18,"pip fruit, rolls/buns"
+4956,2014-04-03,"whole milk, margarine"
+4956,2014-05-07,bottled water
+4956,2014-11-20,yogurt
+4994,2015-08-02,"sausage, fruit/vegetable juice"
